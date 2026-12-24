@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-place="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=overlays-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; media-src 'self' blob: https://raw.githubusercontent.com; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="seal" content="ab3aceea13">
+<meta name="theme-color" content="#030405">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MK Cinema">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="A private cinema.">
+<link rel="manifest" href="./hall/hall.webmanifest">
+<link rel="apple-touch-icon" href="./hall/marks/slit-180.png">
+<link rel="icon" type="image/png" href="./hall/marks/slit-48.png">
+<link rel="preload" href="./hall/letters/tar-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./hall/hall.css">
+<title>MK Cinema</title>
+<script type="module" src="./hall/main.js"></script>
+</head>
+<body>
+<div id="edge" aria-hidden="true"></div>
+<div id="bed" aria-hidden="true"></div>
+<canvas id="black" aria-hidden="true"></canvas>
+<div id="first" aria-hidden="true"></div>
+<div id="title" class="is-on" aria-hidden="true"><b>MK Cinema</b><small></small></div>
+<main id="hall" hidden>
+<div id="roll" role="listbox" tabindex="0"></div>
+<div id="facts" class="is-under"></div>
+<div id="nothing" hidden></div>
+<div id="find" role="search" hidden><div id="find-letters" aria-hidden="true"></div><input id="find-line" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"></div>
+<nav id="families"></nav>
+</main>
+<div id="top" hidden><button type="button" id="word-back" class="word"></button><span></span><button type="button" id="word-find" class="word"></button><button type="button" id="word-sound" class="word" aria-pressed="false"></button></div>
+<section id="film" aria-label="MK Cinema" hidden></section>
+<section id="scene" hidden></section>
+<div id="backstage" hidden></div>
+<p id="aloud" class="sr-only" role="status" aria-live="polite"></p>
+<noscript>MK Cinema needs JavaScript.</noscript>
+</body>
+</html>
