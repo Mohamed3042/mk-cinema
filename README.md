@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/front/title-still.webp">
-    <img src="docs/front/title.webp" width="100%" alt="MK Cinema: slabs of black iron, seen only by the flicker of a projector behind them; its light comes through the slits, through the dust, goes out for a moment and stutters back">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mohamed3042/mk-cinema/main/docs/front/title-still.webp">
+    <img src="https://raw.githubusercontent.com/Mohamed3042/mk-cinema/main/docs/front/title.webp" width="100%" alt="MK Cinema: slabs of black iron, seen only by the flicker of a projector behind them; its light comes through the slits, through the dust, goes out for a moment and stutters back">
   </picture>
 </p>
 
@@ -12,8 +12,8 @@ A dark hall. The only light in it is the film.
 <h2><img src="docs/front/h-way.webp" width="370" alt="The lights go down"></h2>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/front/journey-still.webp">
-  <img src="docs/front/journey.webp" width="100%" alt="The running hall with made-up films: the names go by on the black liquid, one is chosen, the liquid opens, the film plays alone, and the black closes over it again">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mohamed3042/mk-cinema/main/docs/front/journey-still.webp">
+  <img src="https://raw.githubusercontent.com/Mohamed3042/mk-cinema/main/docs/front/journey.webp" width="100%" alt="The running hall with made-up films: the names go by on the black liquid, one is chosen, the liquid opens, the film plays alone, and the black closes over it again">
 </picture>
 
 Turn the names with a finger. The one that stops begins to play under the black. Tap it, and the black opens.
@@ -31,8 +31,8 @@ Turn the names with a finger. The one that stops begins to play under the black.
 <h2><img src="docs/front/h-inside.webp" width="156" alt="Inside"></h2>
 
 <picture>
-  <source media="(max-width: 767px)" srcset="docs/front/inside-phone.jpg">
-  <img src="docs/front/inside.jpg" width="100%" alt="How it works: the films lie in a locked place; your key stays with you; the hall is dark until a film gives light. The page holds no film. It asks for one with your key, and plays it as it comes">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/Mohamed3042/mk-cinema/main/docs/front/inside-phone.jpg">
+  <img src="https://raw.githubusercontent.com/Mohamed3042/mk-cinema/main/docs/front/inside.jpg" width="100%" alt="How it works: the films lie in a locked place; your key stays with you; the hall is dark until a film gives light. The page holds no film. It asks for one with your key, and plays it as it comes">
 </picture>
 
 The hall itself is closed. My films play at **[mohamed3042.github.io](https://mohamed3042.github.io/)**.
